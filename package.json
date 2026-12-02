@@ -1,6 +1,6 @@
 {
   "name": "dsh-session-usage",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Per-conversation token usage for the dsh Web GUI: every recorded conversation with its input, cache-read, cache-write, and output token totals, parsed straight from the local session logs",
   "type": "module",
   "engines": {
@@ -35,7 +35,7 @@
     }
   },
   "peerDependencies": {
-    "@deepseek-ai/dsh": ">=0.2.1-rc.2"
+    "@deepseek-ai/dsh": ">=0.2.1-rc.2 || >=0.2.2-0 || >=0.3.0-0 || >=1.0.0-0"
   },
   "license": "MIT",
   "author": "Aily-DSH",
